@@ -4,7 +4,7 @@ Multi-Agent Reinforcement Learning Framework for HIV Intervention Analysis
 
 2. Inside each folder, train_IPPO runs the code for IPPO, train_CTDE runs the code for CTDE and train_CTDE_action runs the code for CTDE (action).
 
-**Code contributors**: Dinesh Sharma, Hanisha Tatapudi 
+**Code contributors**: [Dinesh Sharma](https://github.com/dinesharma1), [Hanisha Tatapudi]() 
 
 **Manuscript**:    
 Dinesh Sharma, Ankit Shah, and Chaitra Gopalappa, A multi-agent reinforcement learning framework for public health decision analysis, Healthcare Analytics, Vol 8, November 2025 [LINK](https://doi.org/10.1016/j.health.2025.100436)
