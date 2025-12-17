@@ -1,4 +1,4 @@
-Multi-Agent Reinforcement Learning Framework for HIV Intervention Policies
+Multi-Agent Reinforcement Learning Framework for HIV Intervention Analysis
 
 1. 'training code' contains the code for two states CA and FL
 
